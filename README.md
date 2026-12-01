@@ -1,8 +1,6 @@
 # WinHack (Ongoing)
 WinHack is a library (or perhaps framework?) designed to make Windows user-space manipulation easier for .NET developers.
 
-It provides foundation and abstractions for working with process manipulation, memory access, and API hooking. Instead of writing repetitive boilerplate code, developers can focus directly on their experiments.
-
 ## Target
 WinHack currently targets:
 
